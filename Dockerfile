@@ -1,4 +1,5 @@
-FROM dunglas/frankenphp:builder-php8.5-trixie AS frankenphp-builder
+ARG FRANKENPHP_VERSION=1.14.2
+FROM dunglas/frankenphp:${FRANKENPHP_VERSION}-builder-php8.5-trixie AS frankenphp-builder
 
 # Copy xcaddy in the builder image
 COPY --from=caddy:builder /usr/bin/xcaddy /usr/bin/xcaddy
@@ -20,7 +21,7 @@ RUN CGO_ENABLED=1 \
         # Add extra Caddy modules here
         --with github.com/caddyserver/transform-encoder
 
-FROM dunglas/frankenphp:php8.5-trixie
+FROM dunglas/frankenphp:${FRANKENPHP_VERSION}-php8.5-trixie
 
 COPY --from=frankenphp-builder /usr/local/bin/frankenphp /usr/local/bin/frankenphp
 

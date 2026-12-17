@@ -4,6 +4,26 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [Unreleased]
+
+### Changed
+
+- Pinned both the builder and runtime images to FrankenPHP `1.14.2` by default. Override both with the `FRANKENPHP_VERSION` build argument.
+
+## [8.5.0] to [8.5.2] - 2026-04-09
+
+### Added
+
+- Added the `mysqli` PHP extension (`5ea61a6`).
+
+### Changed
+
+- Upgraded PHP from 8.4 to 8.5 (`9a9302b`).
+
+- The container now runs as `www-data` instead of root (`5ea61a6`).
+
+- Replaced the `memcache` PHP extension with `memcached` (`4a8d9e2`, `336c9d4`).
+
 ## [8.4.2] - 2025-01-XX
 
 ### Changed
