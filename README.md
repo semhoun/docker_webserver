@@ -10,7 +10,7 @@ A modern, high-performance PHP webserver Docker image built on
 ## Features
 
 - **FrankenPHP** - Modern PHP application server built on Caddy
-- **PHP 8.4** with extensive extension support
+- **PHP 8.6** with extensive extension support
 - **Automatic HTTPS** with Let's Encrypt support
 - **HTTP/2** and **HTTP/3** support
 - **Brotli** and **Gzip** compression
@@ -86,8 +86,9 @@ Multiple PHP versions are available via different branches/tags:
 
 | PHP Version | Branch | Tags |
 |-------------|--------|------|
-| 8.5 | `main` | `8.5.x`, `latest` |
-| 8.4 | `php-8.4` | `8.5.x` |
+| 8.6 | `main` | `8.6.x`, `latest` |
+| 8.5 | `php-8.5` | `8.5.x` |
+| 8.4 | `php-8.4` | `8.4.x` |
 | 8.2 | `php-8.2` | `8.2.x` |
 | 8.1 | `php-8.1` | `8.1.x` |
 | 8.0 | `php-8.0` | `8.0.x` |

@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 
+- Upgraded PHP from 8.5 to 8.6 in both the builder and runtime images.
+- Switched to building PECL extensions from source because the PHP 8.6 image no longer includes the `pecl` CLI.
+- Temporarily pinned phpredis to `6.4.0RC3` and Memcached, APCu and Imagick to specific upstream commits because their stable releases did not compile with PHP 8.6.
 - Pinned both the builder and runtime images to FrankenPHP `1.14.2` by default. Override both with the `FRANKENPHP_VERSION` build argument.
 
 ## [8.5.0] to [8.5.2] - 2026-04-09
