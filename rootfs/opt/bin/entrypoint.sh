@@ -58,7 +58,7 @@ ${SITE_ADDRESS} {
 
   log {
     output stdout
-    format formatted "{common_log}"
+    format transform "{common_log}"
   }
 ${TRACING_BLOCK}
 }
