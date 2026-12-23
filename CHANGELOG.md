@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [8.6.1] - 2026-12-23
+
+### Changed
+
+- Upgraded phpredis from `6.4.0RC3` to the stable `6.4.0` release, which fixes RedisCluster memory errors and read timeout handling on reused connections.
+
+## [8.6.0] - 2026-12-18
+
 ### Changed
 
 - Upgraded PHP from 8.5 to 8.6 in both the builder and runtime images.

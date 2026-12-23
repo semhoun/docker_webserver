@@ -58,8 +58,8 @@ RUN apt-get update -y \
        && tar -xzf /tmp/ext.tgz --strip-components=1 -C "/usr/src/php/ext/$1"; \
      } \
   && fetch_ext opentelemetry https://pecl.php.net/get/opentelemetry-1.5.0.tgz \
+  && fetch_ext redis https://pecl.php.net/get/redis-6.4.0.tgz \
 # Pin PHP 8.6 fixes until stable releases are available
-  && fetch_ext redis https://pecl.php.net/get/redis-6.4.0RC3.tgz \
   && fetch_ext memcached https://github.com/php-memcached-dev/php-memcached/archive/f9c47538335df2040a0c2fc2a838ca65e59084fa.tar.gz \
   && fetch_ext apcu https://github.com/krakjoe/apcu/archive/5f76aa6322da038885e4eeb2b59f9708a4266206.tar.gz \
   && fetch_ext imagick https://github.com/Imagick/imagick/archive/6e058f221ce6e51173608b99da6e47e45b621934.tar.gz \
